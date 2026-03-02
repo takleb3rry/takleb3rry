@@ -1,6 +1,6 @@
 # Hey, I'm Jeff 👋
 
-Executive Director at [Renewal Initiatives](https://renewalinitiatives.org), a Massachusetts 501(c)(3) nonprofit focused on affordable housing and regenerative agriculture.
+Board Member at [Renewal Initiatives](https://renewalinitiatives.org), a Massachusetts 501(c)(3) nonprofit focused on affordable housing and regenerative agriculture.
 
 I build internal tools for the org using **Claude Code** as my development partner — no traditional dev background, just problems that needed solving.
 
